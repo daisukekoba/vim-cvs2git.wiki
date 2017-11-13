@@ -1,3 +1,4 @@
+```
 $ mkdir vim-cvs
 $ cd vim-cvs
 $ rsync -av rsync://vim.cvs.sourceforge.net/cvsroot/vim .
@@ -9,3 +10,4 @@ $ mkdir vim-cvs2git
 $ cd vim-cvs2git
 $ git init
 $ cat ../vim-cvs/vim/tmp/blob.dat ../vimcvs/vim/tmp/dump.dat | git fast-import
+```
